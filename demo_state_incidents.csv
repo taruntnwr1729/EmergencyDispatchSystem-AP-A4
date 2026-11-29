@@ -1,0 +1,17 @@
+type|id|description|distance|severity|status|assignedUnit|field1|field2
+FIRE|I02|Warehouse fire|5.0000000000|3|ASSIGNED|U02|100.0000000000|true
+MEDICAL|I01|Road accident|20.0000000000|4|RESOLVED|U01|2|1
+SEARCH|I04|Missing hiker|25.0000000000|5|OPEN||1|10.0000000000
+INFRASTRUCTURE|I03|Bridge damage|15.0000000000|4|OPEN||800|true
+MEDICAL|I06|Fall injury|8.0000000000|2|OPEN||1|0
+POWER_FAILURE|I05|Grid outage|12.0000000000|4|OPEN||20|true
+FIRE|I07|Chemical plant blaze|18.5000000000|5|OPEN||250.0000000000|true
+MEDICAL|I08|Multi-vehicle pileup|14.0000000000|5|OPEN||4|2
+SEARCH|I09|Lost child in forest|22.0000000000|5|OPEN||1|15.0000000000
+INFRASTRUCTURE|I10|Water main rupture|7.0000000000|3|OPEN||500|true
+POWER_FAILURE|I11|Hospital backup generator fault|4.0000000000|5|OPEN||50|true
+FIRE|I12|Brush fire near highway|9.0000000000|2|OPEN||80.0000000000|false
+MEDICAL|I13|Cardiac arrest at stadium|6.5000000000|4|OPEN||1|1
+SEARCH|I14|Stranded climbers on ridge|30.0000000000|4|OPEN||2|20.0000000000
+INFRASTRUCTURE|I15|Collapsed retaining wall|11.5000000000|3|OPEN||350|false
+POWER_FAILURE|I16|Substation transformer trip|16.0000000000|3|OPEN||30|false

@@ -1,0 +1,4 @@
+type|id|description|distance|severity|status|assignedUnit|field1|field2
+FIRE|I02|Fire 1|10.0000000000|5|OPEN||100.0000000000|false
+MEDICAL|I01|Road accident|20.0000000000|4|RESOLVED|U01|2|1
+FIRE|I03|Fire 2|5.0000000000|5|OPEN||100.0000000000|false
